@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addons>
+<addon id="skin.nocturne" version="1.5.3" name="Nocturne" provider-name="Nicolas">
+	<requires><import addon="xbmc.gui" version="5.17.0"/></requires>
+	<extension point="xbmc.gui.skin" debugging="false" effectslowdown="1.0">
+		<res width="1920" height="1080" aspect="16:9" default="true" folder="xml"/>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<platform>all</platform><license>CC BY-SA 4.0, GPL-2.0-or-later</license>
+		<summary lang="en_GB">A fast, black, cinematic skin</summary><summary lang="fr_FR">Un thème noir, cinéma et rapide</summary>
+		<description lang="en_GB">Big backdrop, customisable rows, no background service and no required add-on. Secondary windows are adapted from Estuary (Team Kodi, phil65, Ichabod Fletchman).</description>
+		<description lang="fr_FR">Grand visuel, rangées personnalisables, aucun service en arrière-plan et aucune extension obligatoire. Les fenêtres secondaires sont adaptées d'Estuary (Team Kodi, phil65, Ichabod Fletchman).</description>
+		<assets><icon>resources/icon.png</icon><fanart>resources/fanart.jpg</fanart></assets>
+	</extension>
+</addon>
+<addon id="plugin.audio.sonix" version="1.0.2" name="Sonix" provider-name="Nicolas">
+  <requires><import addon="xbmc.python" version="3.0.1"/></requires>
+  <extension point="xbmc.python.pluginsource" library="default.py"><provides>audio</provides></extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Your Sonix playlists in Kodi</summary>
+    <summary lang="fr_FR">Tes playlists Sonix dans Kodi</summary>
+    <description lang="en_GB">Reads playlists, favourites and albums live from a Sonix server (also works with Navidrome and other Subsonic servers).</description>
+    <description lang="fr_FR">Lit en direct les playlists, favoris et albums de ton serveur Sonix. Fonctionne aussi avec Navidrome et les autres serveurs Subsonic.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets><icon>icon.png</icon></assets>
+  </extension>
+</addon>
+<addon id="repository.nocturne" name="Dépôt Nocturne" version="1.0.0" provider-name="Nicolas">
+  <extension point="xbmc.addon.repository" name="Dépôt Nocturne">
+    <dir>
+      <info compressed="false">https://raw.githubusercontent.com/nicolasbertin01-crypto/kodi/main/depot/addons.xml</info>
+      <checksum>https://raw.githubusercontent.com/nicolasbertin01-crypto/kodi/main/depot/addons.xml.md5</checksum>
+      <datadir zip="true">https://raw.githubusercontent.com/nicolasbertin01-crypto/kodi/main/depot/</datadir>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Nocturne skin and Sonix add-on</summary>
+    <summary lang="fr_FR">Le thème Nocturne et l'extension Sonix</summary>
+    <description lang="en_GB">Keeps the Nocturne skin and the Sonix music add-on up to date.</description>
+    <description lang="fr_FR">Garde à jour le thème Nocturne et l'extension musicale Sonix.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets><icon>icon.png</icon></assets>
+  </extension>
+</addon>
+</addons>
