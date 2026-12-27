@@ -29,9 +29,9 @@
 <addon id="repository.nocturne" name="Dépôt Nocturne" version="1.0.0" provider-name="Nicolas">
   <extension point="xbmc.addon.repository" name="Dépôt Nocturne">
     <dir>
-      <info compressed="false">https://raw.githubusercontent.com/nicolasbertin01-crypto/kodi/main/depot/addons.xml</info>
-      <checksum>https://raw.githubusercontent.com/nicolasbertin01-crypto/kodi/main/depot/addons.xml.md5</checksum>
-      <datadir zip="true">https://raw.githubusercontent.com/nicolasbertin01-crypto/kodi/main/depot/</datadir>
+      <info compressed="false">https://raw.githubusercontent.com/nicolasbertin01-crypto/kodi/refs/heads/main/depot/addons.xml</info>
+      <checksum>https://raw.githubusercontent.com/nicolasbertin01-crypto/kodi/refs/heads/main/depot/addons.xml.md5</checksum>
+      <datadir zip="true">https://raw.githubusercontent.com/nicolasbertin01-crypto/kodi/refs/heads/main/depot/</datadir>
     </dir>
   </extension>
   <extension point="xbmc.addon.metadata">
