@@ -44,4 +44,21 @@
     <assets><icon>icon.png</icon></assets>
   </extension>
 </addon>
+<addon id="plugin.video.rediff" version="1.0.0" name="Rediff" provider-name="Nicolas">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+    <import addon="plugin.video.catchuptvandmore" version="0.2.41" optional="true"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py"><provides>video</provides></extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">French catch-up TV on one screen</summary>
+    <summary lang="fr_FR">Le replay de France tv, TF1+ et M6+ sur un seul écran</summary>
+    <description lang="en_GB">New episodes of the shows you follow, resume, one search across France tv, TF1+ and M6+. Playback is handled by Catch-up TV &amp; More, which must be installed.</description>
+    <description lang="fr_FR">Les nouveaux épisodes de tes émissions, la reprise de lecture et une seule recherche pour France tv, TF1+ et M6+. La lecture est assurée par Catch-up TV &amp; More, qui doit rester installée.</description>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <assets><icon>resources/icon.png</icon><fanart>resources/fanart.jpg</fanart></assets>
+  </extension>
+</addon>
 </addons>
