@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="skin.nocturne" version="1.9.2" name="Nocturne" provider-name="Nicolas">
+<addon id="skin.nocturne" version="1.10.0" name="Nocturne" provider-name="Nicolas">
 	<requires><import addon="xbmc.gui" version="5.17.0"/></requires>
 	<extension point="xbmc.gui.skin" debugging="false" effectslowdown="1.0">
 		<res width="1920" height="1080" aspect="16:9" default="true" folder="xml"/>
@@ -25,6 +25,23 @@
     <license>MIT</license>
     <assets><icon>icon.png</icon></assets>
   </extension>
+</addon>
+<addon id="plugin.video.nocturne.clips" name="Clips" version="1.0.0" provider-name="Nocturne">
+	<requires>
+		<import addon="xbmc.python" version="3.0.1"/>
+	</requires>
+	<extension point="xbmc.python.pluginsource" library="main.py">
+		<provides>video</provides>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="fr_FR">Vos clips, comme une chaîne musicale</summary>
+		<summary lang="en_GB">Your music videos, like a music channel</summary>
+		<description lang="fr_FR">Composez vos chaînes à partir de vos dossiers de clips : qualité minimum, ordre ou hasard, favoris, clips écartés, titre à l'écran.</description>
+		<description lang="en_GB">Build channels from your music video folders: minimum quality, in order or shuffled, favourites, banned clips, on-screen titles.</description>
+		<platform>all</platform>
+		<license>GPL-2.0-or-later</license>
+		<assets><icon>icon.png</icon><fanart>resources/art/fanart.jpg</fanart></assets>
+	</extension>
 </addon>
 <addon id="repository.nocturne" name="Dépôt Nocturne" version="1.0.1" provider-name="Nicolas">
   <extension point="xbmc.addon.repository" name="Dépôt Nocturne">
