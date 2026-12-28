@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="skin.nocturne" version="1.8.1" name="Nocturne" provider-name="Nicolas">
+<addon id="skin.nocturne" version="1.9.0" name="Nocturne" provider-name="Nicolas">
 	<requires><import addon="xbmc.gui" version="5.17.0"/></requires>
 	<extension point="xbmc.gui.skin" debugging="false" effectslowdown="1.0">
 		<res width="1920" height="1080" aspect="16:9" default="true" folder="xml"/>
