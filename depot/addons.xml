@@ -44,7 +44,7 @@
     <assets><icon>icon.png</icon></assets>
   </extension>
 </addon>
-<addon id="plugin.video.rediff" version="1.0.1" name="Rediff" provider-name="Nicolas">
+<addon id="plugin.video.rediff" version="1.0.2" name="Rediff" provider-name="Nicolas">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
     <import addon="plugin.video.catchuptvandmore" version="0.2.41" optional="true"/>
