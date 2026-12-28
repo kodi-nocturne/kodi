@@ -26,19 +26,19 @@
     <assets><icon>icon.png</icon></assets>
   </extension>
 </addon>
-<addon id="repository.nocturne" name="Dépôt Nocturne" version="1.0.0" provider-name="Nicolas">
+<addon id="repository.nocturne" name="Dépôt Nocturne" version="1.0.1" provider-name="Nicolas">
   <extension point="xbmc.addon.repository" name="Dépôt Nocturne">
     <dir>
-      <info compressed="false">https://raw.githubusercontent.com/nicolasbertin01-crypto/kodi/refs/heads/main/depot/addons.xml</info>
-      <checksum>https://raw.githubusercontent.com/nicolasbertin01-crypto/kodi/refs/heads/main/depot/addons.xml.md5</checksum>
-      <datadir zip="true">https://raw.githubusercontent.com/nicolasbertin01-crypto/kodi/refs/heads/main/depot/</datadir>
+      <info compressed="false">https://raw.githubusercontent.com/kodi-nocturne/kodi/refs/heads/main/depot/addons.xml</info>
+      <checksum>https://raw.githubusercontent.com/kodi-nocturne/kodi/refs/heads/main/depot/addons.xml.md5</checksum>
+      <datadir zip="true">https://raw.githubusercontent.com/kodi-nocturne/kodi/refs/heads/main/depot/</datadir>
     </dir>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <summary lang="en_GB">Nocturne skin and Sonix add-on</summary>
-    <summary lang="fr_FR">Le thème Nocturne et l'extension Sonix</summary>
-    <description lang="en_GB">Keeps the Nocturne skin and the Sonix music add-on up to date.</description>
-    <description lang="fr_FR">Garde à jour le thème Nocturne et l'extension musicale Sonix.</description>
+    <summary lang="en_GB">Nocturne skin, Sonix and Rediff add-ons</summary>
+    <summary lang="fr_FR">Le thème Nocturne et les extensions Sonix et Rediff</summary>
+    <description lang="en_GB">Keeps the Nocturne skin and the Sonix and Rediff add-ons up to date.</description>
+    <description lang="fr_FR">Garde à jour le thème Nocturne et les extensions Sonix et Rediff.</description>
     <platform>all</platform>
     <license>MIT</license>
     <assets><icon>icon.png</icon></assets>
